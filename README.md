@@ -1,8 +1,13 @@
 <div align="center">
+  <!-- GitHub filters links by theme and strips hidden and img srcset.
+       Other renderers can use the first picture for both themes. -->
   <a href="https://docs.langchain.com/oss/python/langchain/overview#gh-light-mode-only">
-    <img alt="LangChain Logo" src=".github/images/logo-light.svg" width="50%">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset=".github/images/logo-light.svg">
+      <img alt="LangChain Logo" src=".github/images/logo-light.svg" srcset=".github/images/logo-dark.svg" width="50%">
+    </picture>
   </a>
-  <a href="https://docs.langchain.com/oss/python/langchain/overview#gh-dark-mode-only">
+  <a href="https://docs.langchain.com/oss/python/langchain/overview#gh-dark-mode-only" hidden>
     <img alt="LangChain Logo" src=".github/images/logo-dark.svg" width="50%">
   </a>
 </div>
